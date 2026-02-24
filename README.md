@@ -1,9 +1,9 @@
 # Ubuntu-User-and-File-Management
 
-## 📋 Project Overview
+## Project Overview
 This repository contains the documentation and evidence for the **Individual Practical Task** in Operating Systems. The focus is on demonstrating foundational "Power User" skills within an Ubuntu Linux environment, specifically targeting user administration, package management, system internals, and file-level security.
 
-## 🛠️ Focus Areas
+## Focus Areas
 * **Operating System Internals**: Monitoring kernel-managed resources and processes.
 * **User and Group Management**: Creating identities and managing system access.
 * **File Systems**: Navigating directory structures and enforcing permissions.
@@ -11,7 +11,7 @@ This repository contains the documentation and evidence for the **Individual Pra
 
 ---
 
-## 🚀 Practical Task Implementation
+##  Practical Task Implementation
 
 ### 1. User and Group Management
 To demonstrate administrative control, I created a new standard user account.
@@ -87,12 +87,12 @@ I applied security protocols to a report file to ensure data isolation.
 
 ---
 
-## 🔍 Troubleshooting: Package Manager Conflicts
+## Troubleshooting: Package Manager Conflicts
 During administrative tasks, a common issue is the "dpkg lock" error.
 * **Scenario**: If `apt` failed with a lock error, it indicates a background process (like an automatic update) is already using the database.
 * **Resolution**: I would use `ps aux | grep apt` to identify the process and wait for it to finish, or use `sudo fuser -vki /var/lib/dpkg/lock-frontend` to clear the lock safely.
 
 ---
 
-## 🏁 Conclusion
+## Conclusion
 The tasks performed confirm a comprehensive understanding of Ubuntu Linux administration. By successfully managing users, software, resources, and file security, I have fulfilled the requirements for the this Practical Task.
